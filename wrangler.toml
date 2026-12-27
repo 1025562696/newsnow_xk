@@ -3,6 +3,6 @@ pages_build_output_dir = "dist/output/public"
 compatibility_date = "2024-10-03"
 
 [[d1_databases]]
-binding = "NEWSNOW_DB"
+binding = "newsnow-db"
 database_name = "newsnow-db"
-database_id = ""
+database_id = "35485919-bc53-4405-86e8-84bc714c1e58"
