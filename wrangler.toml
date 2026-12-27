@@ -1,7 +1,7 @@
-name = "newsnow"
+name = "newsnow-xk"
 compatibility_date = "2024-10-03"
 
 [[d1_databases]]
-binding = "newsnow-xk"
+binding = "db"
 database_name = "newsnow-db"
 database_id = "35485919-bc53-4405-86e8-84bc714c1e58"
